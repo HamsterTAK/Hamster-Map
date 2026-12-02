@@ -7,10 +7,10 @@
         "name": "微笑狗",
         "category": "friendly",
         "desc": "",
-        "stream": "https://jtmctrafficcctv2.gov.taipei:443/NVR/8076bdaf-ccbd-4c29-8f0c-7b2f166f15b8/live.m3u8",
+        "stream": "https://hls.bote.gov.taipei/hls/361/index.m3u8",
         "coord": "51R UH 51890 65890 (25.00126, 121.53235)",
-        "time": "2026/10/25 21:52:11 (Stephanie)",
-        "updatedBy": "Stephanie"
+        "time": "2026/12/2 16:38:12 (Neoyang)",
+        "updatedBy": "Neoyang"
       },
       "geometry": {
         "type": "Point",
