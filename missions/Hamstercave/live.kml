@@ -431,7 +431,7 @@
       <name><![CDATA[Objectives]]></name>
       <description><![CDATA[[Mission: Hamstercave]
 [📜 任務簡報 / 區域公佈欄]
-PRIMARY Objectives
+🔵PRIMARY Objectives
 
 ✅1. Sabotage north AA Sites at the radio Tower
 ✅2. Eliminate the PMC in the village area
@@ -439,7 +439,7 @@ PRIMARY Objectives
 ⬜4. Sabotage South AA site ath the bridge checkpoint
 ⬜5. Exfil via helipad in the south
 
-Secondary Objectives
+🔵Secondary Objectives
 
 ⬜1. Gather intel in the suspected command outpost
 --
@@ -448,7 +448,7 @@ Secondary Objectives
 
 
 座標：51R UH 51842 65778 (25.00025, 121.53187)
-更新：2026/12/10 00:08:23 (HeenHQ)]]></description>
+更新：2026/12/10 05:11:25 (Neoyang)]]></description>
       <styleUrl>#style_briefing</styleUrl>
       <Style>
         <IconStyle>
