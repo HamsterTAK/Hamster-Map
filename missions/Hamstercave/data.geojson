@@ -120,11 +120,11 @@
       "properties": {
         "name": "Objectives",
         "category": "briefing",
-        "desc": "PRIMARY Objectives\n\n✅1. Sabotage north AA Sites at the radio Tower\n✅2. Eliminate the PMC in the village area\n❌3. Verify the contents of the two warehouses in the compound\n⬜4. Sabotage South AA site ath the bridge checkpoint\n⬜5. Exfil via helipad in the south\n\nSecondary Objectives\n\n1. Gather intel in the suspected command outpost\n--\n--\n--\n\n",
+        "desc": "PRIMARY Objectives\n\n✅1. Sabotage north AA Sites at the radio Tower\n✅2. Eliminate the PMC in the village area\n❌3. Verify the contents of the two warehouses in the compound\n⬜4. Sabotage South AA site ath the bridge checkpoint\n⬜5. Exfil via helipad in the south\n\nSecondary Objectives\n\n⬜1. Gather intel in the suspected command outpost\n--\n--\n--\n\n",
         "stream": "",
-        "coord": "51R UH 51842 65778 (25.00026, 121.53187)",
-        "time": "2026/12/9 23:17:35 (Neoyang)",
-        "updatedBy": "Neoyang"
+        "coord": "51R UH 51842 65778 (25.00025, 121.53187)",
+        "time": "2026/12/10 00:08:23 (HeenHQ)",
+        "updatedBy": "HeenHQ"
       },
       "geometry": {
         "type": "Point",
